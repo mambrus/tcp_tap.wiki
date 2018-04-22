@@ -17,4 +17,5 @@ will be replicated back and forth to the new client as well.
 # Pages
 
 * [Home](Home)
+* [How it works](How_it_works)
 * [The old README](README) - In need of re-work
