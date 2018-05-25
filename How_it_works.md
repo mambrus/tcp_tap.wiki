@@ -2,7 +2,7 @@
 How `TCP-TAP` works explained with the KGdb-GDB front-end/back-end use-case.
 
 Many other scenarios are possible, but here is where `TCP-TAP` shines and what
-it was mande for.  
+it was made for.  
 
 ## Fron-end / back-end normal operation
 
@@ -12,6 +12,11 @@ it was mande for.
 
 ![](KDbg_GDB_TCP-TAP_principle_simplified.gif)
 
-## Full overview of what back-end sees
+## Full overview of what front-end sees
+
+From front-ends perspective it still sees and interact with only
+one process using the same protocol (i.e. any as data/interfaces
+are unmodified) that it was designed for. The whole cluster of
+additional features and processes are invisible to it.
 
 ![](KDbg_GDB_What_FE_sees.gif)
