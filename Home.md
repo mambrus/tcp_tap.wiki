@@ -17,5 +17,6 @@ will be replicated back and forth to the new client as well.
 # Pages
 
 * [Home](Home)
+* [Use TCP-TAP with kdbg](Use_TCP-TAP_with_kdbg) - a use-case by example
 * [How it works](How_it_works)
 * [The old README](README) - In need of re-work
