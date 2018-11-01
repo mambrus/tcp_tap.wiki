@@ -155,6 +155,7 @@ Regardless of it seems to work or not, connect with `telnet` as soon as
 you (re-)started `KDbg` as you did above. You should see every step the
 GUI invokes on the back-end. 
 
+![kdbg with tcp-tap](kdbg_with_tcp-tap.png)
 
 ### Quirks
 
