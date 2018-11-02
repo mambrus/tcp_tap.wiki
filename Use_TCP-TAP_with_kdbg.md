@@ -217,7 +217,7 @@ for ((;1;)); do telnet localhost 7654; sleep 1; done
 * Command fill-in, page-up/down doesn't work. GDB has detected it's
   `stdin` is not a terminal, i.e. it has switched of it's `readline`
   support. I.e. `GDB` interprets input line-by-line instead of per-key
-  literally. This is due to that `telnet` is operating _"canonical"_
+  literally. This is partly due to that `telnet` is operating _"canonical"_
   (line-by-line).
 
 * GDB settings influencing session work-flow:
@@ -227,7 +227,7 @@ for ((;1;)); do telnet localhost 7654; sleep 1; done
 | pagination            |
 | interactive-mode      |
 | tty                   |
-| readline              |
+| editing               |
 | history exp           |
 
 These quirks and more the following script wrapper will help you with:
