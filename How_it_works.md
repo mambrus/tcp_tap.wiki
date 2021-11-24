@@ -4,7 +4,7 @@ How `TCP-TAP` works explained with the KGdb-GDB front-end/back-end use-case.
 Many other scenarios are possible, but here is where `TCP-TAP` shines and what
 it was made for.  
 
-## Fron-end / back-end normal operation
+## Front-end / back-end normal operation
 
 ![](KDbg_GDB_nornal.gif)
 
